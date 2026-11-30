@@ -18,6 +18,9 @@ set -g fish_greeting
 alias ls eza
 alias ll 'eza -lah --icons auto'
 alias tree 'eza --tree --icons'
+# fish 4.x embeds its functions, so zoxide 0.9.8 can't read cd.fish from disk.
+# Copy the real cd first (before the alias shadows it); zoxide's init then skips its own copy.
+functions --copy cd __zoxide_cd_internal 2>/dev/null
 alias cd z # zoxide
 alias g git
 alias gs 'git status'

@@ -9,10 +9,8 @@ binds {
 
     // ─── Applications ───
     //Mod+T                          hotkey-overlay-title="Open Terminal: Foot" { spawn "foot"; }
-    // Launch via .desktop entries so the keyring flag in Exec= applies (keyring/ stow
-    // package on Ubuntu, withGnomeKeyring in nixos/.../apps/chromium.nix).
-    // Desktop IDs: Ubuntu snap <name>_<app>, then deb/RPM, then Flatpak IDs. NixOS bins are already wrapped.
-    // A host stows keyring/ (snap) or keyring-deb/, so the other set's IDs fail and fall through.
+    // Launch via .desktop entries so one bind works on every host: Ubuntu snap
+    // <name>_<app>, then deb/RPM, then Flatpak IDs, then the bare command (NixOS).
     Mod+B                               hotkey-overlay-title="Open Browser: Brave" { spawn-sh "gtk-launch brave_brave || gtk-launch brave-browser || brave";}
     Mod+S                               hotkey-overlay-title="Open VSCode" { spawn-sh "gtk-launch code_code || gtk-launch com.microsoft.VSCode || gtk-launch code || code";}
     Mod+M                            hotkey-overlay-title="Open Emacs" { spawn-sh "emacsclient -c -a 'emacs'"; }

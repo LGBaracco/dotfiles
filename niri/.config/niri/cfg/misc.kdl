@@ -11,6 +11,10 @@ environment {
   QT_WAYLAND_DISABLE_WINDOWDECORATION "1"
   XDG_CURRENT_DESKTOP "niri"
   XDG_MENU_PREFIX "plasma-"
+  // Chromium/Electron use gnome-keyring only on desktops they see as GNOME-like; under
+  // niri they fall back to an unencrypted store. This is their last-resort desktop hint
+  // (also read by Qt6 and xdg-utils); portals go by XDG_CURRENT_DESKTOP only.
+  GNOME_DESKTOP_SESSION_ID "this-is-deprecated"
 }
 
 cursor {

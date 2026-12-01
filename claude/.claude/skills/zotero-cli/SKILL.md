@@ -186,6 +186,8 @@ eight; say what they mean in a note on the item.
 
 Writes in local mode need a one-time `zotero-mcp authorize-local` (Zotero 10
 or newer) or web API credentials. A write refused for that reason says so.
+Here the credentials are fish universal variables, invisible to bash: run every
+write, and anything refused with "local-only mode", as `fish -c 'zotero-cli ...'`.
 
 ## When something looks wrong
 

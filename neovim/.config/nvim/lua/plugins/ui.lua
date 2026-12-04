@@ -1,8 +1,21 @@
 -- Eager UI chrome, then deferred light-UI plugins. Dashboard: plugins.dashboard.
 local has = require("config.has")
 
--- nightfox.nvim, carbonfox variant. oxocarbon stays installed: `:colorscheme oxocarbon`.
-vim.cmd.colorscheme("carbonfox")
+-- gruvbox.nvim, hard contrast to match Ghostty's "Gruvbox Dark Hard" (bg #1d2021).
+-- Follows 'background' (dark/light). Alternatives stay installed:
+-- `:colorscheme carbonfox` (nightfox.nvim), `:colorscheme oxocarbon`.
+require("gruvbox").setup({
+    contrast = "hard", -- "hard" | "soft" | "" (medium)
+    italic = {
+        strings = false,
+        emphasis = true,
+        comments = true,
+        operators = false,
+        folds = true,
+    },
+    transparent_mode = false,
+})
+vim.cmd.colorscheme("gruvbox")
 
 require("nvim-web-devicons").setup()
 require("fidget").setup()
@@ -20,7 +33,7 @@ if has("noice.nvim") then
 end
 if has("nvim-notify") then
     require("notify").setup({
-        background_colour = "#161616",
+        background_colour = "Normal", -- follows the colorscheme
     })
     vim.notify = require("notify")
 end
@@ -64,25 +77,6 @@ require("lualine").setup({
 
 --- Deferred (one tick after UIEnter, or on filetype) ---
 require("lze").load({
-    {
-        -- Alternative colorscheme, not active: `:colorscheme gruvbox` loads it
-        -- (lze ColorSchemePre runs setup first). Follows 'background' (dark/light).
-        "gruvbox.nvim",
-        colorscheme = "gruvbox",
-        after = function()
-            require("gruvbox").setup({
-                contrast = "soft", -- "hard" | "soft" | "" (medium)
-                italic = {
-                    strings = false,
-                    emphasis = true,
-                    comments = true,
-                    operators = false,
-                    folds = true,
-                },
-                transparent_mode = false,
-            })
-        end,
-    },
     {
         "nvim-scrollbar",
         event = "DeferredUIEnter",

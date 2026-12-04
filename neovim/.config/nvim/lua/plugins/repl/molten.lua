@@ -40,19 +40,19 @@ vim.g.molten_output_virt_lines = true
 vim.g.molten_tick_rate = 200
 
 -- Molten only links its groups when they don't exist yet (hl_utils), so define
--- them before init. oxocarbon's FloatBorder is fg == bg (invisible), hence the
--- explicit border colours. Re-applied on :colorscheme.
+-- them before init. Explicit border colours (gruvbox palette) because oxocarbon's
+-- FloatBorder is fg == bg (invisible). Re-applied on :colorscheme.
 local function set_molten_highlights()
     local hl = vim.api.nvim_set_hl
-    hl(0, "MoltenOutputBorder", { fg = "#525252", bg = "NONE" })
-    hl(0, "MoltenOutputBorderSuccess", { fg = "#42be65", bg = "NONE" })
-    hl(0, "MoltenOutputBorderFail", { fg = "#ee5396", bg = "NONE" })
+    hl(0, "MoltenOutputBorder", { fg = "#665c54", bg = "NONE" })
+    hl(0, "MoltenOutputBorderSuccess", { fg = "#b8bb26", bg = "NONE" })
+    hl(0, "MoltenOutputBorderFail", { fg = "#fb4934", bg = "NONE" })
     hl(0, "MoltenOutputWin", { link = "NormalFloat" })
     hl(0, "MoltenOutputWinNC", { link = "NormalFloat" })
-    hl(0, "MoltenOutputFooter", { fg = "#78a9ff", bg = "NONE", italic = true })
+    hl(0, "MoltenOutputFooter", { fg = "#83a598", bg = "NONE", italic = true })
     hl(0, "MoltenCell", { link = "CursorLine" })
-    -- Comment is too dim for stdout; base04 without italics.
-    hl(0, "MoltenVirtualText", { fg = "#dde1e6", bg = "NONE" })
+    -- Comment is too dim for stdout; fg2 without italics.
+    hl(0, "MoltenVirtualText", { fg = "#d5c4a1", bg = "NONE" })
 end
 set_molten_highlights()
 

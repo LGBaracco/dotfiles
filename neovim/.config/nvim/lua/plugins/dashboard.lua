@@ -1,4 +1,4 @@
--- dashboard-nvim (doom theme): setup, oxocarbon highlight overrides, header art
+-- dashboard-nvim (doom theme): setup, gruvbox highlight overrides, header art
 -- highlighting, and buffer-local motion blocking. Requires the colorscheme to be
 -- applied first (plugins.ui).
 
@@ -7,12 +7,12 @@
 local header_ns = vim.api.nvim_create_namespace("lorenzo_dashboard_header")
 
 local function set_dashboard_hl()
-    vim.api.nvim_set_hl(0, "DashboardHeader", { fg = "#4589ff", bg = "NONE" })
-    vim.api.nvim_set_hl(0, "DashboardHeaderArt", { fg = "#4589ff", bg = "NONE" })
-    vim.api.nvim_set_hl(0, "DashboardKey", { fg = "#be95ff", bg = "NONE" })
-    vim.api.nvim_set_hl(0, "DashboardIcon", { fg = "#42be65", bg = "NONE" })
-    vim.api.nvim_set_hl(0, "DashboardDesc", { fg = "#f2f4f8", bg = "NONE" })
-    vim.api.nvim_set_hl(0, "DashboardFooter", { fg = "#878d96", bg = "NONE" })
+    vim.api.nvim_set_hl(0, "DashboardHeader", { fg = "#83a598", bg = "NONE" })
+    vim.api.nvim_set_hl(0, "DashboardHeaderArt", { fg = "#83a598", bg = "NONE" })
+    vim.api.nvim_set_hl(0, "DashboardKey", { fg = "#d3869b", bg = "NONE" })
+    vim.api.nvim_set_hl(0, "DashboardIcon", { fg = "#b8bb26", bg = "NONE" })
+    vim.api.nvim_set_hl(0, "DashboardDesc", { fg = "#ebdbb2", bg = "NONE" })
+    vim.api.nvim_set_hl(0, "DashboardFooter", { fg = "#928374", bg = "NONE" })
 end
 
 local function is_block_art_line(line)

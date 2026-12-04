@@ -5,7 +5,7 @@
 
     { "name": "nightfox.nvim", "src": "https://github.com/EdenEast/nightfox.nvim", "nix": "nightfox-nvim" },
     { "name": "oxocarbon.nvim", "src": "https://github.com/nyoom-engineering/oxocarbon.nvim", "nix": "oxocarbon-nvim" },
-    { "name": "gruvbox.nvim", "src": "https://github.com/ellisonleao/gruvbox.nvim", "nix": "gruvbox-nvim", "lazy": true },
+    { "name": "gruvbox.nvim", "src": "https://github.com/ellisonleao/gruvbox.nvim", "nix": "gruvbox-nvim" },
     { "name": "dashboard-nvim", "src": "https://github.com/nvimdev/dashboard-nvim", "nix": "dashboard-nvim" },
     { "name": "lualine.nvim", "src": "https://github.com/nvim-lualine/lualine.nvim", "nix": "lualine-nvim" },
     { "name": "nvim-navic", "src": "https://github.com/SmiteshP/nvim-navic", "nix": "nvim-navic" },

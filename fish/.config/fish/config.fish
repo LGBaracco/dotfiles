@@ -55,6 +55,9 @@ function tunnel
 end
 # Claude Code read-only Ask mode (agent + Bash hook in ~/.claude)
 alias ask 'CLAUDE_ASK_MODE=1 claude --agent ask'
+
+# pi setup for mapping agent
+alias pimapper 'PI_CODING_AGENT_DIR=$HOME/Documents/mapping_agent/.pi/agent pi'
 # Rebuild shortcuts
 alias nfu 'cd ~/nixos && nix flake update --commit-lock-file'
 alias nrs 'nh os switch $HOME/nixos#$hostname'

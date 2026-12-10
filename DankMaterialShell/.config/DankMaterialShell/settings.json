@@ -27,7 +27,7 @@
   "matugenScheme": "scheme-fruit-salad",
   "runUserMatugenTemplates": false,
   "popupTransparency": 0.78,
-  "widgetBackgroundColor": "sc",
+  "widgetBackgroundColor": "default",
   "buttonColorMode": "secondary",
   "niriLayoutGapsOverride": 2,
   "niriLayoutRadiusOverride": 4,
@@ -191,7 +191,7 @@
   "centeringMode": "geometric",
   "clockDateFormat": "d MMM",
   "spotlightSectionViewModes": {
-    "apps": "grid"
+    "apps": "list"
   },
   "dankLauncherV2BorderEnabled": true,
   "dankLauncherV2UnloadOnClose": true,
@@ -449,7 +449,9 @@
       "attachToScreenEdge": false,
       "followInterfaceStyle": false,
       "widgetFollowInterfaceStyle": false,
-      "widgetStyle": "segments"
+      "widgetStyle": "flat",
+      "surfaceColor": "default",
+      "surfaceCustomColor": "#6750A4"
     }
   ],
   "desktopWidgetInstances": [

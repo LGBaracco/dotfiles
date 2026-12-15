@@ -64,15 +64,6 @@
       "row": 0
     },
     {
-      "id": "lock",
-      "enabled": true,
-      "w": 1,
-      "h": 1,
-      "small": true,
-      "col": 6,
-      "row": 0
-    },
-    {
       "id": "power",
       "enabled": true,
       "w": 1,
@@ -108,9 +99,9 @@
     {
       "id": "builtin_vpn",
       "enabled": true,
-      "w": 4,
+      "w": 2,
       "h": 1,
-      "col": 4,
+      "col": 6,
       "row": 2
     },
     {
@@ -185,6 +176,21 @@
       "small": true,
       "col": 4,
       "row": 0
+    },
+    {
+      "id": "builtin_tailscale",
+      "enabled": true,
+      "w": 2,
+      "h": 1,
+      "col": 4,
+      "row": 2
+    },
+    {
+      "id": "lock",
+      "enabled": true,
+      "w": 1,
+      "h": 1,
+      "small": true
     }
   ],
   "appIdSubstitutions": [],

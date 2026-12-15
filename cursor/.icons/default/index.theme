@@ -1,0 +1,6 @@
+# X11 apps that ignore XCURSOR_THEME (Chromium/CEF/Electron under xwayland-satellite,
+# with no XSETTINGS daemon or Xcursor.theme resource) load the theme named "default".
+# This overrides /usr/share/icons/default (Adwaita on Ubuntu).
+[Icon Theme]
+Name=Default
+Inherits=breeze_cursors

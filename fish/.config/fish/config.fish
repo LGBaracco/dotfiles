@@ -22,6 +22,7 @@ alias tree 'eza --tree --icons'
 # Copy the real cd first (before the alias shadows it); zoxide's init then skips its own copy.
 functions --copy cd __zoxide_cd_internal 2>/dev/null
 alias cd z # zoxide
+alias bat batcat
 alias g git
 alias gs 'git status'
 alias ga 'git add'

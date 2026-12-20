@@ -6,6 +6,7 @@
   "permissions": {
     "defaultMode": "auto"
   },
+  "model": "opus",
   "skillOverrides": {
     "anthropic-skills:docs": "off",
     "anthropic-skills:docx": "off",
@@ -142,10 +143,14 @@
   },
   "modelSettings": {
     "claude-opus-5-5": {
-      "effortLevel": "xhigh"
+      "effortLevel": "high"
     }
   },
   "awaySummaryEnabled": false,
+  "voice": {
+    "enabled": true,
+    "mode": "hold"
+  },
   "theme": "dark-ansi",
   "editorMode": "vim",
   "autoMode": {
@@ -176,5 +181,6 @@
       "**Org-specific CLIs**: None configured — frequently used non-standard CLIs observed: fd, apt-cache, emacsclient, flatpak, zotero-cli, rt, dpkg, fish, strings",
       "routine under /home/lorenzo/dotfiles/ prefix: standard dotfiles maintenance (stow operations, Nix rebuilds, config edits) treated as ordinary local development"
     ]
-  }
+  },
+  "voiceEnabled": true
 }

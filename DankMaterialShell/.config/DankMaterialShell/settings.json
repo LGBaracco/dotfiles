@@ -39,7 +39,6 @@
   "touchpadAccelSpeed": 0.2,
   "firstDayOfWeek": 1,
   "calendarBackend": "dankcal",
-  "syncComponentAnimationSpeeds": false,
   "enableRippleEffects": false,
   "motionEffect": 1,
   "barElevationEnabled": false,
@@ -315,29 +314,72 @@
           "launcherLogoColorOverride": "surface"
         },
         {
-          "id": "cpuUsage",
+          "id": "sysmon",
           "enabled": true,
-          "minimumWidth": false
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "usage",
+                "temp"
+              ],
+              "graph": false,
+              "on": true
+            }
+          ]
         },
         {
-          "id": "cpuTemp",
+          "id": "sysmon",
           "enabled": true,
-          "minimumWidth": true
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "memory",
+              "vals": [
+                "used",
+                "swap"
+              ]
+            }
+          ]
         },
         {
-          "id": "memUsage",
+          "id": "sysmon",
           "enabled": true,
-          "minimumWidth": true,
-          "showSwap": true,
-          "showInGb": false
+          "metrics": [
+            {
+              "device": "disk",
+              "vals": [
+                "write",
+                "read"
+              ],
+              "graph": false,
+              "on": true
+            }
+          ],
+          "style": "ring",
+          "label": "icon",
+          "popout": "compact"
         },
         {
-          "id": "network_speed_monitor",
-          "enabled": true
-        },
-        {
-          "id": "idleInhibitor",
-          "enabled": true
+          "id": "sysmon",
+          "enabled": true,
+          "popout": "compact",
+          "metrics": [
+            {
+              "device": "net",
+              "vals": [
+                "down",
+                "up"
+              ],
+              "graph": false,
+              "on": true,
+              "compact": true,
+              "hideIdle": true
+            }
+          ],
+          "label": "icon",
+          "style": "icon"
         }
       ],
       "centerWidgets": [
@@ -394,7 +436,8 @@
           "enabled": true,
           "batteryPillPercentSign": false,
           "batteryStyle": "icon",
-          "showBatteryPercentOnlyOnBattery": true
+          "showBatteryPercentOnlyOnBattery": true,
+          "batteryDirection": "vertical"
         },
         {
           "id": "controlCenterButton",
@@ -460,42 +503,7 @@
       "surfaceCustomColor": "#6750A4"
     }
   ],
-  "desktopWidgetInstances": [
-    {
-      "id": "dw_1784052140923_5feahyy8k",
-      "widgetType": "systemMonitor",
-      "name": "System Monitor",
-      "enabled": false,
-      "config": {
-        "showHeader": true,
-        "transparency": 0.8,
-        "colorMode": "secondary",
-        "customColor": "#9c27b0",
-        "showCpu": true,
-        "showCpuGraph": true,
-        "showCpuTemp": true,
-        "showGpuTemp": true,
-        "gpuPciId": "10de:13c2",
-        "showMemory": true,
-        "showMemoryGraph": true,
-        "showNetwork": true,
-        "showNetworkGraph": true,
-        "showDisk": true,
-        "showTopProcesses": false,
-        "topProcessCount": 3,
-        "topProcessSortBy": "cpu",
-        "layoutMode": "list",
-        "graphInterval": 60,
-        "displayPreferences": [
-          {
-            "name": "HDMI-A-4",
-            "model": "IPS237"
-          }
-        ],
-        "showOnOverlay": false
-      }
-    }
-  ],
+  "desktopWidgetInstances": [],
   "builtInPluginSettings": {
     "dms_settings_search": {
       "trigger": "?"
@@ -521,7 +529,7 @@
       "allowWithoutTrigger": false
     }
   },
-  "configVersion": 42,
+  "configVersion": 52,
   "lockScreenWidgetInstances": [
     {
       "id": "lock_clock",
@@ -631,6 +639,7 @@
       "spacing": 10,
       "itemSpacing": 14,
       "margin": 0,
+      "notch": false,
       "bottomGap": -18,
       "transparency": 0.8,
       "followInterfaceStyle": false,
@@ -638,10 +647,12 @@
       "smartAutoHide": true,
       "useOverlayLayer": false,
       "editOnRightClick": false,
+      "showEditWidgetsInContextMenu": true,
       "showOnFullscreen": false,
       "openOnOverview": true,
       "groupByApp": true,
       "separatePinnedAndRunningApps": false,
+      "showRunningApps": true,
       "restoreSpecialWorkspaceOnClick": false,
       "isolateDisplays": true,
       "indicatorStyle": "line",
@@ -855,5 +866,7 @@
       "col": 3,
       "row": 0
     }
-  ]
+  ],
+  "motionDuration": 0,
+  "controlCenterColumns": 8
 }

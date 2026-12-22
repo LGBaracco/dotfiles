@@ -346,24 +346,6 @@
         {
           "id": "sysmon",
           "enabled": true,
-          "metrics": [
-            {
-              "device": "disk",
-              "vals": [
-                "write",
-                "read"
-              ],
-              "graph": false,
-              "on": true
-            }
-          ],
-          "style": "ring",
-          "label": "icon",
-          "popout": "compact"
-        },
-        {
-          "id": "sysmon",
-          "enabled": true,
           "popout": "compact",
           "metrics": [
             {
@@ -374,8 +356,7 @@
               ],
               "graph": false,
               "on": true,
-              "compact": true,
-              "hideIdle": true
+              "compact": true
             }
           ],
           "label": "icon",
@@ -437,7 +418,8 @@
           "batteryPillPercentSign": false,
           "batteryStyle": "icon",
           "showBatteryPercentOnlyOnBattery": true,
-          "batteryDirection": "vertical"
+          "batteryDirection": "vertical",
+          "batterySeparator": "gap"
         },
         {
           "id": "controlCenterButton",
@@ -868,5 +850,6 @@
     }
   ],
   "motionDuration": 0,
-  "controlCenterColumns": 8
+  "controlCenterColumns": 8,
+  "batteryCriticalThreshold": 11
 }
